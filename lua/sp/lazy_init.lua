@@ -17,7 +17,7 @@ local plugins = {
 {'nvim-telescope/telescope.nvim', tag = '0.1.5',
 	dependencies = { 'nvim-lua/plenary.nvim' }},
 -- syntax highlighting
-{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"},
+{'nvim-treesitter/nvim-treesitter', lazy = false, build = ':TSUpdate'},
 -- quick link files
 {"ThePrimeagen/harpoon"},
 -- file revision tree
